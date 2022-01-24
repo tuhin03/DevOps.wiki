@@ -1,0 +1,6 @@
+### # Findout local pc interface, For Linux/Ubuntu from terminal
+**`ifconfig`**
+Find the interface from where packets are communicating 
+To show interface activities (UDP packet)
+=sudo tcpdump -i enp4s0/en0(local pc interface)=
+
