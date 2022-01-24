@@ -3,4 +3,9 @@
 Find the interface from where packets are communicating 
 To show interface activities (UDP packet)
 =sudo tcpdump -i enp4s0/en0(local pc interface)=
-
+To known server name from ip address go https://bgp.he.net/
+*** Find ip address from DNS 
+=nslookup web.whatsapp.com(site name)=
+Then find out interface activities for that host address
+ sudo tcpdump -i enp4s0 dst host 157.240.16.52
+then refresh the site, in this case, web.whatsapp.com, then show all the packets
